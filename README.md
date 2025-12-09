@@ -1,37 +1,34 @@
-# A dashboard design using Microsfot Excel
+# Chacation dashboard design using Microsfot Excel
 
-This project helps you to gain a comprehensive set of BI skills, covering both the front-end (data visualisation, user interface design, responsive design, interactivity, and storytelling with data) and back-end (data integration, database knowledge, data ethics, security measures, and data modelling) aspects of the Business Intelligence process. These skills are highly relevant in BI Analyst/Developer, Data Analyst/Scientist, Dashboard Developer, BI Consultant, and Business Analyst roles.
+# Key objectives of the dashboard
+The dashboard aims to provide actionable insights into Chacation’s sales performance to optimize platform efficiency and inform strategic decisions. Specifically, it will:
+- Highlight sales trends and revenue patterns to identify growth opportunities.
+- Reveal market trends (e.g., popular locations, peak booking periods) to guide marketing and pricing strategies.
+- Measure platform efficiency through booking success rates and customer engagement metrics.
+- Enable quick identification of underperforming areas (e.g., low-revenue listings or regions) for targeted improvements.
 
-Task Details: Design a comprehensive BI dashboard using Microsoft Excel for a given business scenario. 
-The dashboard should focus on clarity and simplicity, providing meaningful insights for decision-makers. 
-It must incorporate key performance indicators (KPIs) and adhere to ethical considerations in data collection, processing, and usage.
+# Business scenario
+The dashboard focuses on sales analysis for Chacation, a startup in the online hospitality and travel industry offering a platform for booking homestays in Vietnam. As a growing platform managing over a million customer data points, Chacation needs to analyze sales data to understand booking revenue, customer behavior, and market dynamics, ensuring the platform remains competitive and user-friendly.
 
-# Task 1: Define the Purpose of the Dashboard
-Clearly state the key objectives of the dashboard. What specific insights or information should it communicate?
-Identify the business scenario the dashboard is based on (e.g., sales analysis, customer retention, financial reporting).
-Identify the target audience and describe their information needs.
-Are they executives looking for high-level summaries?
-Are they analysts who need detailed data exploration?
-Are they frontline staff who require real-time operational metrics?
-List at least 3-5 KPIs that align with your objectives and audience needs. Provide a brief justification for each KPI choice.
+# Target audience and Information needs
+1. Audience: Sales Development Team, Sales Development Manager
+2. Role and Needs:
+- As an Executive: Needs high-level summaries to assess overall platform performance (e.g., total revenue, top-performing regions) for strategic planning.
+- As an Analyst: Requires detailed data exploration to drill into trends (e.g., revenue by location, booking patterns over time) for actionable insights.
+- As a Frontline Manager: Seeks near-real-time operational metrics (e.g., recent booking success rates) to address immediate issues like cancellations or low engagement.
+3. Information Needs: The audience want to evaluate platform efficiency (e.g., conversion rates, revenue growth), identify market trends (e.g., peak seasons, popular destinations), and spot inefficiencies (e.g., underperforming listings) to improve sales strategies.
 
-# Task 2: Gather & Structure Data 
+# KPIs
+1. Total booking revenue per type of listing: sum of total revenue from all bookings for each type of listing
+Identify overall sales perfomance and revenue contribution of each type of listing.
+2. Revenue by location: total revenue grouped by listings' address.
+Allow the audience to explore market trends by region, identify performing of each area for marketing or host support.
+3. Booking success rate: percentage of booking with successful payment out of total bookings.
+Measure platform efficiency by tracking complete booking vs. cancellation, help to address the real profit. 
+4. Peak booking periods: number of bookings by check-in date.
+Identify market trends like seasonal spikes, help to adjust promotion or preparing for high-demand/ low-demand periods.
 
-# Task 3: Create visualisations
-Using the structured dataset from Task 2, create at least 3-5 meaningful charts and graphs that effectively communicate key insights. Select the appropriate visualisation type for each KPI:
-
-# Task 4: Design & Structure the Dashboard
-Organise the dashboard into at least three sections:
-KPIs Overview – High-level summaries of key metrics.
-Trends & Comparisons – Graphs and charts showing data patterns.
-Detailed Breakdown – Tables, filters, or drill-down options for more analysis.
-Include a navigation menu using hyperlinks for better usability.
-Ensure the design is visually appealing with a consistent colour scheme, font style, and layout.
-Use interactive elements (e.g., slicers, buttons, filters) to allow dynamic exploration of data.
-Ensure the dashboard provides quick insights while remaining easy to navigate.
-
-# Task 5: Ethical Considerations in Dashboard Design
-Provide a brief but meaningful discussion on how ethical considerations should be integrated into dashboard design.
+  
 
 # Final dashboard
 <img width="1532" height="1136" alt="image" src="https://github.com/user-attachments/assets/96f13d3a-0f37-4ae7-9b85-790c7881af7a" />
